@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O'zbek Milliy Taomlari | Restoranlar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav class="glass-nav fixed w-full z-50 top-0 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <a href="index.html" class="flex-shrink-0 flex items-center space-x-2">
+                        <i class="fas fa-utensils text-[var(--color-secondary)] text-2xl"></i>
+                        <span class="font-playfair font-bold text-2xl text-gradient">Milliy Taomlar</span>
+                    </a>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center space-x-6">
+                    <a href="index.html" class="text-gray-600 dark:text-gray-300 hover:text-[var(--color-secondary)] transition-colors">Bosh sahifa</a>
+                    <a href="catalog.html" class="text-gray-600 dark:text-gray-300 hover:text-[var(--color-secondary)] transition-colors">Taomlar</a>
+                    <a href="recipes.html" class="text-gray-600 dark:text-gray-300 hover:text-[var(--color-secondary)] transition-colors">Retseptlar</a>
+                    <a href="drinks.html" class="text-gray-600 dark:text-gray-300 hover:text-[var(--color-secondary)] transition-colors">Ichimliklar</a>
+                    <a href="restaurants.html" class="text-[var(--color-primary)] dark:text-blue-400 font-semibold transition-colors">Restoranlar</a>
+                    <a href="blog.html" class="text-gray-600 dark:text-gray-300 hover:text-[var(--color-secondary)] transition-colors">Blog</a>
+                    <a href="gallery.html" class="text-gray-600 dark:text-gray-300 hover:text-[var(--color-secondary)] transition-colors">Galereya</a>
+                    <a href="contact.html" class="text-gray-600 dark:text-gray-300 hover:text-[var(--color-secondary)] transition-colors border border-[var(--color-primary)] px-4 py-1 rounded-full hover:bg-[var(--color-primary)] hover:text-white transition-all">Aloqa</a>
+                    <button class="theme-toggle ml-2 p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700 transition">
+                        <i class="fas fa-moon dark:hidden"></i>
+                        <i class="fas fa-sun hidden dark:block text-yellow-400"></i>
+                    </button>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="flex items-center lg:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-600 dark:text-gray-300 hover:text-gray-900 focus:outline-none p-2 rounded-md">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 z-[60] bg-white dark:bg-gray-900 transform translate-x-full transition-transform duration-300 ease-in-out lg:hidden flex flex-col">
+        <div class="flex justify-between items-center p-6 border-b border-gray-200 dark:border-gray-800">
+            <span class="font-playfair font-bold text-2xl text-gradient">Menu</span>
+            <button id="close-menu-btn" class="text-gray-500 hover:text-gray-800 dark:hover:text-white">
+                <i class="fas fa-times text-2xl"></i>
+            </button>
+        </div>
+        <div class="flex flex-col p-6 space-y-4 overflow-y-auto">
+            <a href="index.html" class="text-xl font-medium text-gray-800 dark:text-gray-200">Bosh sahifa</a>
+            <a href="catalog.html" class="text-xl font-medium text-gray-800 dark:text-gray-200">Taomlar</a>
+            <a href="recipes.html" class="text-xl font-medium text-gray-800 dark:text-gray-200">Retseptlar</a>
+            <a href="drinks.html" class="text-xl font-medium text-gray-800 dark:text-gray-200">Ichimliklar</a>
+            <a href="restaurants.html" class="text-xl font-medium text-[var(--color-primary)] dark:text-blue-400">Restoranlar</a>
+            <a href="blog.html" class="text-xl font-medium text-gray-800 dark:text-gray-200">Blog</a>
+            <a href="gallery.html" class="text-xl font-medium text-gray-800 dark:text-gray-200">Galereya</a>
+            <a href="contact.html" class="text-xl font-medium text-gray-800 dark:text-gray-200">Aloqa</a>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="pt-32 pb-16 bg-[var(--color-bg)]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-[var(--color-text)]">
+            <h1 class="font-playfair text-5xl font-bold mb-6 reveal">Tavsiyamizdagi Restoranlar</h1>
+            <p class="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto reveal delay-100">
+                O'zbekistonning poytaxti Toshkentda va butun yurtda joylashgan eng mashhur avtentik o'zbek oshxonalari.
+            </p>
+        </div>
+    </section>
+
+    <!-- Map & List -->
+    <section class="pb-24 pt-8 bg-[var(--color-bg)] transition-colors">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="space-y-12">
+                <!-- Restaurant 1 -->
+                <div class="flex flex-col md:flex-row bg-white dark:bg-gray-800 rounded-3xl overflow-hidden shadow-xl border border-gray-100 dark:border-gray-700 reveal delay-100">
+                    <div class="md:w-2/5 h-64 md:h-auto img-zoom">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=800" alt="Besh Qozon" class="w-full h-full object-cover">
+                    </div>
+                    <div class="md:w-3/5 p-8 flex flex-col justify-center">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="font-playfair text-3xl font-bold text-[var(--color-text)] mb-2">Besh Qozon Markazi</h3>
+                                <p class="text-[var(--color-primary)] dark:text-blue-400 font-medium">Asosiy ixtisoslik: Palov</p>
+                            </div>
+                            <div class="bg-gray-100 dark:bg-gray-700 px-3 py-1 rounded font-bold text-[var(--color-text)]">
+                                <i class="fas fa-star text-yellow-400 mr-1"></i> 4.9
+                            </div>
+                        </div>
+                        <p class="text-gray-600 dark:text-gray-300 mb-6 flex-grow">
+                            Toshkentdagi eng katta va eng mashhur palov markazlaridan biri bo'lib, bu yerda katta sig'imli qozonlarda har kuni minglab porsiya palovlar qaynatiladi. Turli xil viloyat palovlarini topish mumkin.
+                        </p>
+                        <div class="flex items-center text-sm text-gray-500 dark:text-gray-400 space-x-6">
+                            <span><i class="fas fa-map-marker-alt text-[var(--color-secondary)] mr-2"></i> Toshkent sh. Telere minorasi oldi</span>
+                            <span><i class="fas fa-clock text-[var(--color-secondary)] mr-2"></i> 09:00 - 20:00</span>
+                        </div>
+                        <div class="mt-6 flex space-x-3">
+                            <span class="inline-block bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-200 dark:border-gray-600">To'y Oshi</span>
+                            <span class="inline-block bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-300 text-xs px-3 py-1 rounded-full border border-gray-200 dark:border-gray-600">Choyxona Palov</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Restaurant 2 -->
+                <div class="flex flex-col md:flex-row-reverse bg-white dark:bg-gray-800 rounded-3xl overflow-hidden shadow-xl border border-gray-100 dark:border-gray-700 reveal delay-200">
+                    <div class="md:w-2/5 h-64 md:h-auto img-zoom">
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&q=80&w=800" alt="Afsona" class="w-full h-full object-cover">
+                    </div>
+                    <div class="md:w-3/5 p-8 flex flex-col justify-center">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="font-playfair text-3xl font-bold text-[var(--color-text)] mb-2">Afsona Restorani</h3>
+                                <p class="text-[var(--color-primary)] dark:text-blue-400 font-medium">Zamonaviy O'zbek Oshxonasi</p>
+                            </div>
+                            <div class="bg-gray-100 dark:bg-gray-700 px-3 py-1 rounded font-bold text-[var(--color-text)]">
+                                <i class="fas fa-star text-yellow-400 mr-1"></i> 4.8
+                            </div>
+                        </div>
+                        <p class="text-gray-600 dark:text-gray-300 mb-6 flex-grow">
+                            Premium darajadagi dizayn va ajoyib an'anaviy taomlarni o'z ichiga olgan fine-dining formati. Ham yevropacha, ham milliy uyg'unlik hissini beruvchi mazkur restoran chet el mehmonlari uchun ayni muddao.
+                        </p>
+                        <div class="flex items-center text-sm text-gray-500 dark:text-gray-400 space-x-6">
+                            <span><i class="fas fa-map-marker-alt text-[var(--color-secondary)] mr-2"></i> Taras Shevchenko ko'chasi 30</span>
+                            <span><i class="fas fa-clock text-[var(--color-secondary)] mr-2"></i> 11:00 - 23:00</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8 border-t-4 border-[var(--color-accent)]">
+       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+            <p class="text-gray-500 text-sm mb-4 md:mb-0">
+                &copy; 2026 O'zbek Milliy Taomlari. Barcha huquqlar himoyalangan.
+            </p>
+            <div class="text-sm text-gray-500">
+                Dizayn va ishlanma | <span class="text-[var(--color-accent)]">Web Developer</span>
+            </div>
+        </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

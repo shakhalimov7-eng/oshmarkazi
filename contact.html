@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O'zbek Milliy Taomlari | Biz haqimizda & Aloqa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav class="glass-nav fixed w-full z-50 top-0 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <a href="index.html" class="flex-shrink-0 flex items-center space-x-2">
+                        <i class="fas fa-utensils text-[var(--color-secondary)] text-2xl"></i>
+                        <span class="font-playfair font-bold text-2xl text-gradient">Milliy Taomlar</span>
+                    </a>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center space-x-6">
+                    <a href="index.html" class="text-gray-600 dark:text-gray-300 hover:text-[var(--color-secondary)] transition-colors">Bosh sahifa</a>
+                    <a href="catalog.html" class="text-gray-600 dark:text-gray-300 hover:text-[var(--color-secondary)] transition-colors">Taomlar</a>
+                    <a href="recipes.html" class="text-gray-600 dark:text-gray-300 hover:text-[var(--color-secondary)] transition-colors">Retseptlar</a>
+                    <a href="drinks.html" class="text-gray-600 dark:text-gray-300 hover:text-[var(--color-secondary)] transition-colors">Ichimliklar</a>
+                    <a href="restaurants.html" class="text-gray-600 dark:text-gray-300 hover:text-[var(--color-secondary)] transition-colors">Restoranlar</a>
+                    <a href="blog.html" class="text-gray-600 dark:text-gray-300 hover:text-[var(--color-secondary)] transition-colors">Blog</a>
+                    <a href="gallery.html" class="text-gray-600 dark:text-gray-300 hover:text-[var(--color-secondary)] transition-colors">Galereya</a>
+                    <a href="contact.html" class="text-[var(--color-primary)] dark:text-blue-400 font-semibold border-b-2 border-[var(--color-primary)] pb-1 transition-all flex items-center">Biz haqimizda</a>
+                    <button class="theme-toggle ml-2 p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700 transition">
+                        <i class="fas fa-moon dark:hidden"></i>
+                        <i class="fas fa-sun hidden dark:block text-yellow-400"></i>
+                    </button>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="flex items-center lg:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-600 dark:text-gray-300 hover:text-gray-900 focus:outline-none p-2 rounded-md">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 z-[60] bg-white dark:bg-gray-900 transform translate-x-full transition-transform duration-300 ease-in-out lg:hidden flex flex-col">
+        <div class="flex justify-between items-center p-6 border-b border-gray-200 dark:border-gray-800">
+            <span class="font-playfair font-bold text-2xl text-gradient">Menu</span>
+            <button id="close-menu-btn" class="text-gray-500 hover:text-gray-800 dark:hover:text-white">
+                <i class="fas fa-times text-2xl"></i>
+            </button>
+        </div>
+        <div class="flex flex-col p-6 space-y-4 overflow-y-auto">
+            <a href="index.html" class="text-xl font-medium text-gray-800 dark:text-gray-200">Bosh sahifa</a>
+            <a href="catalog.html" class="text-xl font-medium text-gray-800 dark:text-gray-200">Taomlar</a>
+            <a href="recipes.html" class="text-xl font-medium text-gray-800 dark:text-gray-200">Retseptlar</a>
+            <a href="drinks.html" class="text-xl font-medium text-gray-800 dark:text-gray-200">Ichimliklar</a>
+            <a href="restaurants.html" class="text-xl font-medium text-gray-800 dark:text-gray-200">Restoranlar</a>
+            <a href="blog.html" class="text-xl font-medium text-gray-800 dark:text-gray-200">Blog</a>
+            <a href="gallery.html" class="text-xl font-medium text-gray-800 dark:text-gray-200">Galereya</a>
+            <a href="contact.html" class="text-xl font-medium text-[var(--color-primary)] dark:text-blue-400">Biz haqimizda & Aloqa</a>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="pt-32 pb-16 bg-[var(--color-bg)]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-[var(--color-text)]">
+            <h1 class="font-playfair text-5xl font-bold mb-6 reveal">Biz Haqimizda & Aloqa</h1>
+            <p class="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto reveal delay-100">
+                Loyiha qanday maqsadda yaratildi va biz bilan qanday bog'lanish mumkin?
+            </p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="pb-24 bg-[var(--color-bg)] transition-colors">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 item-start">
+                
+                <!-- About Us -->
+                <div class="reveal">
+                    <h2 class="font-playfair text-3xl font-bold text-[var(--color-text)] mb-6 border-b-2 border-[var(--color-accent)] pb-2 inline-block">Loyiha Maqsadi</h2>
+                    <p class="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
+                        Ushbu web sayt O'zbekistonning betakror va ko'p asrlik tarixga ega milliy oshxonasini butun dunyoga va kelajak avlodga targ'ib qilish maqsadida yaratildi. Turli xil viloyatlarimizdan yiqqan retseptlar, qiziqarli videolar, suratlar orqali odamlarni bir dasturxon atrofiga jamlash – bizning maqsadimizdir.
+                    </p>
+                    <p class="text-gray-600 dark:text-gray-300 mb-8 leading-relaxed">
+                        Biz faqatgina taom tayyorlash jarayonlarini ko'rsatib qolmay, ularning orqasidagi qadriyatlar va mehmondo'stlik tushunchalarini ifodalashga harakat qildik. Mehmon kutish va uni hurmatlash xalqimizning azaliy qonunidir.
+                    </p>
+                    
+                    <h3 class="font-playfair text-2xl font-bold text-[var(--color-text)] mb-4">Bizni kuzatib boring</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-12 h-12 rounded-full bg-blue-600 text-white flex items-center justify-center hover:-translate-y-1 transition transform shadow-lg shadow-blue-500/30">
+                            <i class="fab fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 rounded-full bg-blue-400 text-white flex items-center justify-center hover:-translate-y-1 transition transform shadow-lg shadow-blue-400/30">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 rounded-full bg-pink-600 text-white flex items-center justify-center hover:-translate-y-1 transition transform shadow-lg shadow-pink-600/30">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 rounded-full bg-red-600 text-white flex items-center justify-center hover:-translate-y-1 transition transform shadow-lg shadow-red-600/30">
+                            <i class="fab fa-youtube text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="bg-white dark:bg-gray-800 rounded-2xl shadow-2xl p-8 border border-gray-100 dark:border-gray-700 reveal delay-200">
+                    <h2 class="font-playfair text-3xl font-bold text-[var(--color-text)] mb-6">Bizga Yozing</h2>
+                    <form onsubmit="event.preventDefault(); alert('Xabaringiz yuborildi. Rahmat!');">
+                        <div class="mb-5">
+                            <label for="name" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Ism va Familiya</label>
+                            <input type="text" id="name" class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:ring-2 focus:ring-[var(--color-primary)] focus:border-transparent outline-none transition" placeholder="Ali Valiyev" required>
+                        </div>
+                        <div class="mb-5">
+                            <label for="email" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Elektron pochta</label>
+                            <input type="email" id="email" class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:ring-2 focus:ring-[var(--color-primary)] focus:border-transparent outline-none transition" placeholder="ali@misol.uz" required>
+                        </div>
+                        <div class="mb-6">
+                            <label for="message" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Xabaringiz</label>
+                            <textarea id="message" rows="5" class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:ring-2 focus:ring-[var(--color-primary)] focus:border-transparent outline-none transition" placeholder="Saytingiz ajoyib bo'libdi..." required></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-[var(--color-primary)] text-white font-bold py-3 px-4 rounded-lg hover:bg-blue-800 hover:shadow-lg transition flex justify-center items-center">
+                            Jo'natish <i class="fas fa-paper-plane ml-2"></i>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8 border-t-4 border-[var(--color-accent)]">
+       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+            <p class="text-gray-500 text-sm mb-4 md:mb-0">
+                &copy; 2026 O'zbek Milliy Taomlari. Barcha huquqlar himoyalangan.
+            </p>
+            <div class="text-sm text-gray-500">
+                Dizayn va ishlanma | <span class="text-[var(--color-accent)]">Web Developer</span>
+            </div>
+        </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

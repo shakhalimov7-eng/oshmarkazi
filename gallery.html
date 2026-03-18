@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O'zbek Milliy Taomlari | Galereya</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav class="glass-nav fixed w-full z-50 top-0 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <a href="index.html" class="flex-shrink-0 flex items-center space-x-2">
+                        <i class="fas fa-utensils text-[var(--color-secondary)] text-2xl"></i>
+                        <span class="font-playfair font-bold text-2xl text-gradient">Milliy Taomlar</span>
+                    </a>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center space-x-6">
+                    <a href="index.html" class="text-gray-600 dark:text-gray-300 hover:text-[var(--color-secondary)] transition-colors">Bosh sahifa</a>
+                    <a href="catalog.html" class="text-gray-600 dark:text-gray-300 hover:text-[var(--color-secondary)] transition-colors">Taomlar</a>
+                    <a href="recipes.html" class="text-gray-600 dark:text-gray-300 hover:text-[var(--color-secondary)] transition-colors">Retseptlar</a>
+                    <a href="drinks.html" class="text-gray-600 dark:text-gray-300 hover:text-[var(--color-secondary)] transition-colors">Ichimliklar</a>
+                    <a href="restaurants.html" class="text-gray-600 dark:text-gray-300 hover:text-[var(--color-secondary)] transition-colors">Restoranlar</a>
+                    <a href="blog.html" class="text-gray-600 dark:text-gray-300 hover:text-[var(--color-secondary)] transition-colors">Blog</a>
+                    <a href="gallery.html" class="text-[var(--color-primary)] dark:text-blue-400 font-semibold transition-colors">Galereya</a>
+                    <a href="contact.html" class="text-gray-600 dark:text-gray-300 hover:text-[var(--color-secondary)] transition-colors border border-[var(--color-primary)] px-4 py-1 rounded-full hover:bg-[var(--color-primary)] hover:text-white transition-all">Aloqa</a>
+                    <button class="theme-toggle ml-2 p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700 transition">
+                        <i class="fas fa-moon dark:hidden"></i>
+                        <i class="fas fa-sun hidden dark:block text-yellow-400"></i>
+                    </button>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="flex items-center lg:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-600 dark:text-gray-300 hover:text-gray-900 focus:outline-none p-2 rounded-md">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 z-[60] bg-white dark:bg-gray-900 transform translate-x-full transition-transform duration-300 ease-in-out lg:hidden flex flex-col">
+        <div class="flex justify-between items-center p-6 border-b border-gray-200 dark:border-gray-800">
+            <span class="font-playfair font-bold text-2xl text-gradient">Menu</span>
+            <button id="close-menu-btn" class="text-gray-500 hover:text-gray-800 dark:hover:text-white">
+                <i class="fas fa-times text-2xl"></i>
+            </button>
+        </div>
+        <div class="flex flex-col p-6 space-y-4 overflow-y-auto">
+            <a href="index.html" class="text-xl font-medium text-gray-800 dark:text-gray-200">Bosh sahifa</a>
+            <a href="catalog.html" class="text-xl font-medium text-gray-800 dark:text-gray-200">Taomlar</a>
+            <a href="recipes.html" class="text-xl font-medium text-gray-800 dark:text-gray-200">Retseptlar</a>
+            <a href="drinks.html" class="text-xl font-medium text-gray-800 dark:text-gray-200">Ichimliklar</a>
+            <a href="restaurants.html" class="text-xl font-medium text-gray-800 dark:text-gray-200">Restoranlar</a>
+            <a href="blog.html" class="text-xl font-medium text-gray-800 dark:text-gray-200">Blog</a>
+            <a href="gallery.html" class="text-xl font-medium text-[var(--color-primary)] dark:text-blue-400">Galereya</a>
+            <a href="contact.html" class="text-xl font-medium text-gray-800 dark:text-gray-200">Biz haqimizda & Aloqa</a>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="pt-32 pb-16 bg-[var(--color-bg)]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-[var(--color-text)]">
+            <h1 class="font-playfair text-5xl font-bold mb-6 reveal">Foto Galereya</h1>
+            <p class="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto reveal delay-100">
+                O'zbek dasturxoni mo'jizalari. Ishtahani ochar suratlar to'plami.
+            </p>
+        </div>
+    </section>
+
+    <!-- Masonry Gallery -->
+    <section class="pb-24 pt-8 bg-[var(--color-bg)] transition-colors">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="columns-1 md:columns-2 lg:columns-3 gap-6 space-y-6">
+                
+                <div class="break-inside-avoid rounded-2xl overflow-hidden shadow-lg reveal group relative">
+                    <img src="assets/images/hero.png" alt="Uzbek Dasturxon" class="w-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <span class="text-white font-playfair text-xl font-bold">Bayramona Dasturxon</span>
+                    </div>
+                </div>
+
+                <div class="break-inside-avoid rounded-2xl overflow-hidden shadow-lg reveal delay-100 group relative">
+                    <img src="assets/images/palov.png" alt="Palov" class="w-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <span class="text-white font-playfair text-xl font-bold">Shohona Palov</span>
+                    </div>
+                </div>
+
+                <div class="break-inside-avoid rounded-2xl overflow-hidden shadow-lg reveal delay-200 group relative">
+                    <img src="assets/images/somsa.png" alt="Somsa" class="w-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <span class="text-white font-playfair text-xl font-bold">Tandir Somsa</span>
+                    </div>
+                </div>
+
+                <div class="break-inside-avoid rounded-2xl overflow-hidden shadow-lg reveal group relative">
+                    <img src="assets/images/qozonkabob.png" alt="Qozon Kabob" class="w-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <span class="text-white font-playfair text-xl font-bold">Qozon Kabob</span>
+                    </div>
+                </div>
+
+                <div class="break-inside-avoid rounded-2xl overflow-hidden shadow-lg reveal delay-100 group relative">
+                    <img src="assets/images/shashlik.png" alt="Shashlik" class="w-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <span class="text-white font-playfair text-xl font-bold">Shashlik</span>
+                    </div>
+                </div>
+
+                <div class="break-inside-avoid rounded-2xl overflow-hidden shadow-lg reveal delay-200 group relative">
+                    <img src="assets/images/lagmon.png" alt="Lag'mon" class="w-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <span class="text-white font-playfair text-xl font-bold">Uy Lag'moni</span>
+                    </div>
+                </div>
+
+                <div class="break-inside-avoid rounded-2xl overflow-hidden shadow-lg reveal group relative">
+                    <img src="assets/images/ziravorlar.png" alt="Milliy Ziravorlar" class="w-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <span class="text-white font-playfair text-xl font-bold">Sharq Ziravorlari</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8 border-t-4 border-[var(--color-accent)]">
+       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+            <p class="text-gray-500 text-sm mb-4 md:mb-0">
+                &copy; 2026 O'zbek Milliy Taomlari. Barcha huquqlar himoyalangan.
+            </p>
+            <div class="text-sm text-gray-500">
+                Dizayn va ishlanma | <span class="text-[var(--color-accent)]">Web Developer</span>
+            </div>
+        </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
